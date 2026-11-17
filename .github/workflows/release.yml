@@ -16,7 +16,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Waits until a required reviewer of the "release" environment approves the run. The environment is
+  # configured in the public egk repo (Settings > Environments); see RELEASING.md in the framework repo.
+  # Its own job, so the release job keeps its tag-based OIDC subject for Google Cloud.
+  approve:
+    runs-on: ubuntu-latest
+    environment: release
+    permissions: {}
+    steps:
+      - name: Approved
+        run: echo "Release $GITHUB_REF_NAME approved"
+
   release:
+    needs: approve
     runs-on: ubuntu-latest
     steps:
       - name: Checkout EGK
