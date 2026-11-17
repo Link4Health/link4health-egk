@@ -13,7 +13,7 @@ spotless = "7.0.0.BETA2"
 compileSdk = "35"
 minSDK = "30"
 targetSdk = "35"
-javaTarget = "21"
+javaTarget = "17"
 
 # Kotlin
 kotlin = "2.3.20"
@@ -26,7 +26,7 @@ espressoCore = "3.6.1"
 mockk = "1.13.5"
 
 # Libraries
-bcpkixJdk18on = "1.78.1"
+bcpkixJdk18on = "1.87"
 napier = "2.7.1"
 
 [libraries]
