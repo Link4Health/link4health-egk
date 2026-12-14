@@ -87,10 +87,10 @@ jobs:
             > ~/.gradle/gradle.properties
 
       - name: Test and build
-        run: ./gradlew clean :egk:test :egk:assembleRelease
+        run: sh ./gradlew clean :egk:test :egk:assembleRelease
 
       - name: Publish to Artifact Registry
-        run: ./gradlew :egk:publishLink4HealthEgkLibraryPublicationToGoogleArtifactRegistryRepository
+        run: sh ./gradlew :egk:publishLink4HealthEgkLibraryPublicationToGoogleArtifactRegistryRepository
 
       - name: Create GitHub release
         env:
