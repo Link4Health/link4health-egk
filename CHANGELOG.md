@@ -6,13 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 The `## [<version>]` section becomes the GitHub release notes; see [RELEASING.md](https://github.com/Link4Health/link4health-sdk-android-framework/blob/main/RELEASING.md).
 
-## [Unreleased]
+## [4.1.0-beta.1] - 2026-12-14
+
+### Changed
+
+- Bytecode targets Java 17 instead of Java 21, so host apps building with JVM target 17 can consume the library. No Java 21 APIs were used.
+- BouncyCastle (`bcprov-jdk18on`, `bcpkix-jdk18on`) updated from 1.78.1 to 1.87. Host apps resolved 1.85 with SDK 4.0.1; 1.86 and 1.87 add security fixes.
+
+## [4.0.2-beta.1] - 2026-10-20
 
 ### Changed
 
 - Version is `sdkVersion` (shared with the SDK and demo app) instead of `majorEgkAndroid`/`minorEgkAndroid`/`patchEgkAndroid`; released by tag via `release.yml`. `RELEASENOTES.md` is replaced by this changelog.
-- Bytecode targets Java 17 instead of Java 21, so host apps building with JVM target 17 can consume the library. No Java 21 APIs were used.
-- BouncyCastle (`bcprov-jdk18on`, `bcpkix-jdk18on`) updated from 1.78.1 to 1.87. Host apps resolved 1.85 with SDK 4.0.1; 1.86 and 1.87 add security fixes.
+
+### Fixed
+
+- `gradlew` is committed as executable, so `release.yml` can run it.
 
 ## [4.0.1] - 2026-10-01
 
