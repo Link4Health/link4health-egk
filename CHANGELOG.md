@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 The `## [<version>]` section becomes the GitHub release notes; see [RELEASING.md](https://github.com/Link4Health/link4health-sdk-android-framework/blob/main/RELEASING.md).
 
+## [4.1.0-beta.2] - 2026-12-18
+
+No library code changes since `4.1.0-beta.1`; version bumped to ship alongside Android SDK `4.1.0-beta.2`.
+
 ## [4.1.0-beta.1] - 2026-12-14
 
 ### Changed
