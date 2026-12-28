@@ -32,7 +32,7 @@ To use this library, you must fulfill the following requirements:
 - compileSdk = "35"
 - minSDK = "30"
 - targetSdk = "35"
-- javaTarget = "21"
+- javaTarget = "17"
 
 
 ::: {.caution}
