@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-The `## [<version>]` section becomes the GitHub release notes; see [RELEASING.md](https://github.com/Link4Health/link4health-sdk-android-framework/blob/main/RELEASING.md).
+The `## [<version>]` section becomes the GitHub release notes.
 
 ## [4.1.0] - 2026-12-28
 
