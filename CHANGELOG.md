@@ -4,28 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-The `## [<version>]` section becomes the GitHub release notes; see [RELEASING.md](https://github.com/Link4Health/link4health-sdk-android-framework/blob/main/RELEASING.md).
+The `## [<version>]` section becomes the GitHub release notes.
 
-## [4.1.0-beta.2] - 2026-12-18
+## [4.1.0] - 2026-12-28
 
-No library code changes since `4.1.0-beta.1`; version bumped to ship alongside Android SDK `4.1.0-beta.2`.
-
-## [4.1.0-beta.1] - 2026-12-14
+No API or behaviour changes since 4.0.1; this release changes the build target and dependencies only.
 
 ### Changed
 
 - Bytecode targets Java 17 instead of Java 21, so host apps building with JVM target 17 can consume the library. No Java 21 APIs were used.
-- BouncyCastle (`bcprov-jdk18on`, `bcpkix-jdk18on`) updated from 1.78.1 to 1.87. Host apps resolved 1.85 with SDK 4.0.1; 1.86 and 1.87 add security fixes.
-
-## [4.0.2-beta.1] - 2026-10-20
-
-### Changed
-
-- Version is `sdkVersion` (shared with the SDK and demo app) instead of `majorEgkAndroid`/`minorEgkAndroid`/`patchEgkAndroid`; released by tag via `release.yml`. `RELEASENOTES.md` is replaced by this changelog.
-
-### Fixed
-
-- `gradlew` is committed as executable, so `release.yml` can run it.
+- BouncyCastle (`bcprov-jdk18on`, `bcpkix-jdk18on`, transitively `bcutil-jdk18on`) updated from 1.78.1 to 1.87. Apps using SDK 4.0.1 already resolved 1.85; 1.86 and 1.87 add security fixes.
+- The version is now always identical to the Android SDK version; SDK 4.1.0 depends on egk 4.1.0.
 
 ## [4.0.1] - 2026-10-01
 
